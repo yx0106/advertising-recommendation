@@ -2,7 +2,7 @@ experta==1.9.4
 Flask==1.1.2
 numpy==1.19.4
 pandas==1.1.4
-PyMySQL==0.10.1
+PyMySQL==1.1.1
 requests==2.24.0
 SQLAlchemy==1.4.25
 gunicorn==20.1.0
